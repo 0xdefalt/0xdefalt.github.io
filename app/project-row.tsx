@@ -13,8 +13,10 @@ export function ProjectRow({ project, locale }: { project: Project; locale: Loca
       <div className="project-row__details">
         <p className="project-row__metadata">
           {featured && <span className="project-row__tag">{labels.mainProject}</span>}
+          {tags?.map((tag) => (
+            <span className="project-row__tag" key={tag}>{labels.tags[tag]}</span>
+          ))}
           <span>{labels.categories[category]}</span>
-          {tags?.map((tag) => <span className="project-row__tag" key={tag}>{tag}</span>)}
           {programmingLanguages?.map((language) => (
             <span className="project-language" data-language={language} key={language}>
               {language}

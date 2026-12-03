@@ -1,11 +1,11 @@
-import type { Locale, ProjectCategory, ProjectLink } from "./locales";
+import type { Locale, ProjectCategory, ProjectLink, ProjectTag } from "./locales";
 
 export type Project = {
   id: string;
   title: string;
   category: ProjectCategory;
   featured?: boolean;
-  tags?: readonly string[];
+  tags?: readonly ProjectTag[];
   programmingLanguages?: readonly string[];
   description: Record<Locale, string>;
   credit?: { name: string; href: string };
@@ -36,7 +36,7 @@ export const projects: readonly Project[] = [
     id: "block-selector",
     title: "Defalt's Block Selector",
     category: "mod",
-    tags: ["Minecraft"],
+    tags: ["minecraft"],
     programmingLanguages: ["Java"],
     description: {
       "pt-BR": "Mod em Java cujo objetivo principal é personalizar o seletor de blocos.",
@@ -51,7 +51,7 @@ export const projects: readonly Project[] = [
     id: "autotorch-reforged",
     title: "Defalt's AutoTorch Reforged",
     category: "mod",
-    tags: ["Minecraft"],
+    tags: ["minecraft"],
     programmingLanguages: ["Java"],
     description: {
       "pt-BR": "Mod em Java cujo objetivo principal é colocar tochas automaticamente.",
@@ -70,7 +70,7 @@ export const projects: readonly Project[] = [
     id: "vanilla-reforged",
     title: "Defalt's Vanilla Reforged",
     category: "modpack",
-    tags: ["Minecraft"],
+    tags: ["minecraft"],
     description: {
       "pt-BR": "Modpack para Minecraft com foco na experiência vanilla.",
       en: "A Minecraft modpack focused on the vanilla experience.",
@@ -84,6 +84,7 @@ export const projects: readonly Project[] = [
     id: "whoareu",
     title: "whoareu",
     category: "webApp",
+    tags: ["application"],
     description: {
       "pt-BR": "Crie seu perfil e receba perguntas, inclusive anônimas.",
       en: "Create your profile and receive questions, including anonymous ones.",

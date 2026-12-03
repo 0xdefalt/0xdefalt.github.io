@@ -21,7 +21,7 @@ export function PortfolioDocument({ children, locale }: { children: ReactNode; l
       <head>
         <script dangerouslySetInnerHTML={{ __html: restoreTheme }} />
       </head>
-      <body id="topo">{children}</body>
+      <body id="top">{children}</body>
     </html>
   );
 }

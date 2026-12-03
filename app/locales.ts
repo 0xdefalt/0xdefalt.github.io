@@ -24,8 +24,9 @@ export const copy = {
       mod: "Mod · Fabric",
       server: "Servidor · Minecraft 26.x",
       modpack: "Modpack",
-      webApp: "Aplicação · Web",
+      webApp: "Web",
     },
+    tags: { minecraft: "Minecraft", application: "Aplicação" },
     links: { github: "GitHub", modrinth: "Modrinth", website: "Website", x: "X (Twitter)", discord: "Discord" },
   },
   en: {
@@ -46,11 +47,13 @@ export const copy = {
       mod: "Mod · Fabric",
       server: "Server · Minecraft 26.x",
       modpack: "Modpack",
-      webApp: "App · Web",
+      webApp: "Web",
     },
+    tags: { minecraft: "Minecraft", application: "App" },
     links: { github: "GitHub", modrinth: "Modrinth", website: "Website", x: "X (Twitter)", discord: "Discord" },
   },
 };
 
 export type ProjectCategory = keyof (typeof copy)[Locale]["categories"];
 export type ProjectLink = keyof (typeof copy)[Locale]["links"];
+export type ProjectTag = keyof (typeof copy)[Locale]["tags"];

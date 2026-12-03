@@ -26,13 +26,13 @@ export function PortfolioPage({ locale }: { locale: Locale }) {
   return (
     <>
       <Header aria-label="Defalt" className="portfolio-header">
-        <SkipToContent href="#conteudo">{labels.skipToContent}</SkipToContent>
-        <HeaderName href="#topo" prefix="">
+        <SkipToContent href="#content">{labels.skipToContent}</SkipToContent>
+        <HeaderName href="#top" prefix="">
           <Terminal size={20} aria-hidden="true" />
           Defalt
         </HeaderName>
         <HeaderNavigation aria-label={labels.navigation}>
-          <HeaderMenuItem href="#projetos">{labels.projects}</HeaderMenuItem>
+          <HeaderMenuItem href="#projects">{labels.projects}</HeaderMenuItem>
         </HeaderNavigation>
         <HeaderGlobalBar>
           <Link className="portfolio-header__github" href={githubProfile}>
@@ -54,16 +54,16 @@ export function PortfolioPage({ locale }: { locale: Locale }) {
         </HeaderGlobalBar>
       </Header>
 
-      <main id="conteudo" tabIndex={-1}>
+      <main id="content" tabIndex={-1}>
         <Grid className="portfolio-grid">
           <Column sm={4} md={8} lg={16}>
             <section className="hero" aria-labelledby="hero-title">
               <WorkspacePath showLinux={labels.showLinuxPath} showWindows={labels.showWindowsPath} />
               <h1 id="hero-title">Defalt</h1>
               <p className="hero__description">{labels.bio}</p>
-              <Button href="#projetos">{labels.explore}</Button>
+              <Button href="#projects">{labels.explore}</Button>
             </section>
-            <section className="projects" id="projetos" aria-labelledby="projects-title">
+            <section className="projects" id="projects" aria-labelledby="projects-title">
               <h2 id="projects-title">{labels.projects}</h2>
               {projects.map((project) => (
                 <ProjectRow key={project.id} project={project} locale={locale} />
@@ -77,7 +77,7 @@ export function PortfolioPage({ locale }: { locale: Locale }) {
         <Grid className="portfolio-grid">
           <Column sm={4} md={8} lg={16} className="site-footer__row">
             <code>{'println("Hello, world!")'}</code>
-            <Link href="#topo">
+            <Link href="#top">
               {labels.backToTop} <ArrowUp size={16} aria-hidden="true" />
             </Link>
           </Column>
