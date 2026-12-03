@@ -20,6 +20,7 @@ export const projects: readonly Project[] = [
     title: "Starset Network",
     category: "server",
     featured: true,
+    tags: ["minecraft"],
     description: {
       "pt-BR": "Servidor brasileiro de sobrevivência para Minecraft: Java & Bedrock.",
       en: "Brazilian survival server for Minecraft: Java & Bedrock.",

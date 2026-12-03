@@ -22,7 +22,7 @@ export const copy = {
     enableDark: "Ativar modo escuro",
     categories: {
       mod: "Mod · Fabric",
-      server: "Servidor · Minecraft 26.x",
+      server: "Servidor · 26.x",
       modpack: "Modpack",
       webApp: "Web",
     },
@@ -45,7 +45,7 @@ export const copy = {
     enableDark: "Enable dark mode",
     categories: {
       mod: "Mod · Fabric",
-      server: "Server · Minecraft 26.x",
+      server: "Server · 26.x",
       modpack: "Modpack",
       webApp: "Web",
     },
